@@ -1,0 +1,17 @@
+prompt_id,branch,channel,path,duration_s,rms,silence_ratio,clipping_ratio,spectral_centroid_hz,hypothesis,wer_raw,wer_capped,lsd_to_baseline_clean_db,lsd_channel_damage_db
+p1_hinglish_order,baseline,clean,outputs/clean/baseline/p1_hinglish_order.wav,5.664,0.09222,0.5512,0.0,884.1,駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向,3.25,1.0,0.0,0.0
+p1_hinglish_order,baseline,distorted,outputs/distorted/baseline/p1_hinglish_order.wav,5.664,0.14417,0.0,0.0,1898.5,now let s show it up oh yeah deliver it we ll jay it up,1.75,1.0,26.591,26.591
+p1_hinglish_order,adapted,clean,outputs/clean/adapted/p1_hinglish_order.wav,6.064,0.08995,0.3564,0.0,1228.5,엘무수요,1.0,1.0,9.937,0.0
+p1_hinglish_order,adapted,distorted,outputs/distorted/adapted/p1_hinglish_order.wav,6.064,0.14607,0.0,0.0,1726.5,私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私,10.75,1.0,28.501,19.621
+p2_english_appt,baseline,clean,outputs/clean/baseline/p2_english_appt.wav,3.856,0.12453,0.2188,0.0,986.6,your appointment is confirmed for monday at poem,0.2222222222222222,0.2222222222222222,0.0,0.0
+p2_english_appt,baseline,distorted,outputs/distorted/baseline/p2_english_appt.wav,3.856,0.17799,0.0,0.0,1701.2,your appointment is confirmed for monday at colham,0.2222222222222222,0.2222222222222222,21.61,21.61
+p2_english_appt,adapted,clean,outputs/clean/adapted/p2_english_appt.wav,3.856,0.09923,0.1354,0.0,1535.0,you re a point when just confronts from one day upon him,1.3333333333333333,1.0,9.482,0.0
+p2_english_appt,adapted,distorted,outputs/distorted/adapted/p2_english_appt.wav,3.856,0.16292,0.0,0.0,1777.8,you re a point when you re just in front of monday at the end,1.4444444444444444,1.0,22.9,14.05
+p3_hindi_support,baseline,clean,outputs/clean/baseline/p3_hindi_support.wav,3.92,0.16162,0.3571,0.0,1188.0,namaste i am your kya saheta,0.875,0.875,0.0,0.0
+p3_hindi_support,baseline,distorted,outputs/distorted/baseline/p3_hindi_support.wav,3.92,0.21513,0.0,0.0,1606.7,namaste i am your jazz co haita kar kaktam,1.0,1.0,23.902,23.902
+p3_hindi_support,adapted,clean,outputs/clean/adapted/p3_hindi_support.wav,3.792,0.11659,0.3598,0.0,1836.9,namaste i am a kid yasa heta kar sattahu,1.0,1.0,6.875,0.0
+p3_hindi_support,adapted,distorted,outputs/distorted/adapted/p3_hindi_support.wav,3.792,0.16721,0.0,0.0,1807.5,namaste i am 30 years ahead of us at this time,1.25,1.0,23.499,17.934
+p4_hinglish_otp,baseline,clean,outputs/clean/baseline/p4_hinglish_otp.wav,6.672,0.10082,0.5526,0.0,906.5,please verify your art,0.75,0.75,0.0,0.0
+p4_hinglish_otp,baseline,distorted,outputs/distorted/baseline/p4_hinglish_otp.wav,6.672,0.14248,0.0,0.0,1771.0,please verify your art yes it i mean delete no it,0.75,0.75,24.313,24.313
+p4_hinglish_otp,adapted,clean,outputs/clean/adapted/p4_hinglish_otp.wav,6.48,0.07596,0.2531,0.0,1531.1,please verify your luck you get me it can you know it,0.75,0.75,10.052,0.0
+p4_hinglish_otp,adapted,distorted,outputs/distorted/adapted/p4_hinglish_otp.wav,6.48,0.12951,0.0,0.0,1905.8,we ain t there why you re hot you get it i mean it i mean it come with it,1.6666666666666667,1.0,25.727,16.732

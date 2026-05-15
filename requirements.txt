@@ -1,0 +1,11 @@
+torch>=2.1
+transformers>=4.39
+numpy
+scipy
+matplotlib
+librosa
+soundfile
+datasets
+jiwer
+PyYAML
+audioop-lts; python_version >= "3.13"

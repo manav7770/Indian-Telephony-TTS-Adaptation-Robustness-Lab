@@ -1,0 +1,42 @@
+[
+  {
+    "id": "p1_hinglish_order",
+    "text": "Hello sir, आपका order कल deliver हो जाएगा।",
+    "reference_for_wer": "hello sir aapka order kal deliver ho jaayega",
+    "branch": "adapted",
+    "path": "outputs/clean/adapted/p1_hinglish_order.wav",
+    "duration_s": 6.064,
+    "latency_s": 2.467,
+    "rtf": 0.407
+  },
+  {
+    "id": "p2_english_appt",
+    "text": "Your appointment is confirmed for Monday at 10 AM.",
+    "reference_for_wer": "your appointment is confirmed for monday at 10 am",
+    "branch": "adapted",
+    "path": "outputs/clean/adapted/p2_english_appt.wav",
+    "duration_s": 3.856,
+    "latency_s": 0.625,
+    "rtf": 0.162
+  },
+  {
+    "id": "p3_hindi_support",
+    "text": "नमस्ते, मैं आपकी क्या सहायता कर सकता हूँ?",
+    "reference_for_wer": "namaste main aapki kya sahayata kar sakta hoon",
+    "branch": "adapted",
+    "path": "outputs/clean/adapted/p3_hindi_support.wav",
+    "duration_s": 3.792,
+    "latency_s": 0.504,
+    "rtf": 0.133
+  },
+  {
+    "id": "p4_hinglish_otp",
+    "text": "Please verify your OTP, यह केवल 5 minute के लिए valid है।",
+    "reference_for_wer": "please verify your otp yeh keval 5 minute ke liye valid hai",
+    "branch": "adapted",
+    "path": "outputs/clean/adapted/p4_hinglish_otp.wav",
+    "duration_s": 6.48,
+    "latency_s": 2.143,
+    "rtf": 0.331
+  }
+]

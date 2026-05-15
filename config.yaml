@@ -1,0 +1,62 @@
+# Indian Telephony TTS Adaptation & Robustness Lab — central config.
+
+audio:
+  sample_rate: 16000     # MMS-TTS native rate; everything downstream stays at 16 kHz.
+  silence_db: 30         # librosa.effects.trim threshold (dB below peak).
+
+tts:
+  model_en: facebook/mms-tts-eng
+  model_hi: facebook/mms-tts-hin
+  segment_silence_ms: 80 # silence inserted between code-switched segments.
+
+# Code-switched and monolingual call-center-style prompts.
+# Each prompt has a stable id used to name output files.
+prompts:
+  - id: p1_hinglish_order
+    text: "Hello sir, आपका order कल deliver हो जाएगा।"
+    reference_for_wer: "hello sir aapka order kal deliver ho jaayega"
+  - id: p2_english_appt
+    text: "Your appointment is confirmed for Monday at 10 AM."
+    reference_for_wer: "your appointment is confirmed for monday at 10 am"
+  - id: p3_hindi_support
+    text: "नमस्ते, मैं आपकी क्या सहायता कर सकता हूँ?"
+    reference_for_wer: "namaste main aapki kya sahayata kar sakta hoon"
+  - id: p4_hinglish_otp
+    text: "Please verify your OTP, यह केवल 5 minute के लिए valid है।"
+    reference_for_wer: "please verify your otp yeh keval 5 minute ke liye valid hai"
+
+dataset:
+  # Tiny target-domain slice (real Indian speech) used to train the post-filter.
+  name: google/fleurs
+  config: hi_in
+  split: train
+  num_samples: 20
+
+adaptation:
+  segment_seconds: 2.0
+  batch_size: 4
+  num_steps: 400
+  lr: 0.0003
+  channels: 32
+  num_blocks: 3
+  residual_scale: 0.35   # clamp the residual so adapter stays near identity
+  seed: 0                # reproducibility for the adaptation training run
+  device: auto           # auto / cpu / mps
+
+distortion:
+  # Telephony channel chain — applied in this order, each toggle-able.
+  enable_resample_8k: true
+  enable_mu_law:      true
+  enable_bandpass:    true
+  bandpass_low:  300
+  bandpass_high: 3400
+  enable_pink_noise:  true
+  noise_snr_db: 8      # punishing — call-center background + line noise
+  enable_soft_clip:   true
+  clip_threshold: 0.7  # aggressive gain-stage saturation
+  enable_reverb:      false  # off by default; bandpass + mu-law already dominate.
+  reverb_decay: 0.25
+
+evaluation:
+  whisper_model: openai/whisper-tiny
+  silence_thresh_rms: 0.01

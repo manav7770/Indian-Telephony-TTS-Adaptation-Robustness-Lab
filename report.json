@@ -1,0 +1,320 @@
+{
+  "headline": {
+    "wer_baseline_clean": 0.7118,
+    "lsd_channel_damage_baseline_clean_db": 0.0,
+    "wer_baseline_distorted": 0.7431,
+    "lsd_channel_damage_baseline_distorted_db": 24.104,
+    "wer_adapted_clean": 0.9375,
+    "lsd_channel_damage_adapted_clean_db": 0.0,
+    "wer_adapted_distorted": 1.0,
+    "lsd_channel_damage_adapted_distorted_db": 17.0843,
+    "channel_damage_baseline_db": 24.104,
+    "channel_damage_adapted_db": 17.0843,
+    "channel_damage_reduction_db (+ve = adapter helps)": 7.0197,
+    "wer_delta_distorted (baseline - adapted, +ve = adapter helps)": -0.2569
+  },
+  "per_prompt": {
+    "p1_hinglish_order": {
+      "text": "Hello sir, आपका order कल deliver हो जाएगा।",
+      "reference": "hello sir aapka order kal deliver ho jaayega",
+      "variants": {
+        "baseline_clean": {
+          "signal": {
+            "duration_s": 5.664,
+            "rms": 0.09222,
+            "silence_ratio": 0.5512,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 884.1
+          },
+          "asr_hypothesis": "駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向",
+          "asr_hypothesis_raw": "駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向を望む 駆け方向",
+          "wer_raw": 3.25,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 0.0,
+          "lsd_channel_damage_db": 0.0
+        },
+        "baseline_distorted": {
+          "signal": {
+            "duration_s": 5.664,
+            "rms": 0.14417,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1898.5
+          },
+          "asr_hypothesis": "now let s show it up oh yeah deliver it we ll jay it up",
+          "asr_hypothesis_raw": "Now, let's show it up. Oh yeah. Deliver it. We'll jay it up.",
+          "wer_raw": 1.75,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 26.591,
+          "lsd_channel_damage_db": 26.591
+        },
+        "adapted_clean": {
+          "signal": {
+            "duration_s": 6.064,
+            "rms": 0.08995,
+            "silence_ratio": 0.3564,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1228.5
+          },
+          "asr_hypothesis": "엘무수요",
+          "asr_hypothesis_raw": "엘무수요?",
+          "wer_raw": 1.0,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 9.937,
+          "lsd_channel_damage_db": 0.0
+        },
+        "adapted_distorted": {
+          "signal": {
+            "duration_s": 6.064,
+            "rms": 0.14607,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1726.5
+          },
+          "asr_hypothesis": "私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私は 私",
+          "asr_hypothesis_raw": "私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私は、私",
+          "wer_raw": 10.75,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 28.501,
+          "lsd_channel_damage_db": 19.621
+        }
+      }
+    },
+    "p2_english_appt": {
+      "text": "Your appointment is confirmed for Monday at 10 AM.",
+      "reference": "your appointment is confirmed for monday at 10 am",
+      "variants": {
+        "baseline_clean": {
+          "signal": {
+            "duration_s": 3.856,
+            "rms": 0.12453,
+            "silence_ratio": 0.2188,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 986.6
+          },
+          "asr_hypothesis": "your appointment is confirmed for monday at poem",
+          "asr_hypothesis_raw": "Your appointment is confirmed for Monday at Poem.",
+          "wer_raw": 0.2222222222222222,
+          "wer_capped": 0.2222222222222222,
+          "lsd_to_baseline_clean_db": 0.0,
+          "lsd_channel_damage_db": 0.0
+        },
+        "baseline_distorted": {
+          "signal": {
+            "duration_s": 3.856,
+            "rms": 0.17799,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1701.2
+          },
+          "asr_hypothesis": "your appointment is confirmed for monday at colham",
+          "asr_hypothesis_raw": "Your appointment is confirmed for Monday at Colham.",
+          "wer_raw": 0.2222222222222222,
+          "wer_capped": 0.2222222222222222,
+          "lsd_to_baseline_clean_db": 21.61,
+          "lsd_channel_damage_db": 21.61
+        },
+        "adapted_clean": {
+          "signal": {
+            "duration_s": 3.856,
+            "rms": 0.09923,
+            "silence_ratio": 0.1354,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1535.0
+          },
+          "asr_hypothesis": "you re a point when just confronts from one day upon him",
+          "asr_hypothesis_raw": "You're a point when just confronts from one day upon him.",
+          "wer_raw": 1.3333333333333333,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 9.482,
+          "lsd_channel_damage_db": 0.0
+        },
+        "adapted_distorted": {
+          "signal": {
+            "duration_s": 3.856,
+            "rms": 0.16292,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1777.8
+          },
+          "asr_hypothesis": "you re a point when you re just in front of monday at the end",
+          "asr_hypothesis_raw": "You're a point when you're just in front of Monday at the end.",
+          "wer_raw": 1.4444444444444444,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 22.9,
+          "lsd_channel_damage_db": 14.05
+        }
+      }
+    },
+    "p3_hindi_support": {
+      "text": "नमस्ते, मैं आपकी क्या सहायता कर सकता हूँ?",
+      "reference": "namaste main aapki kya sahayata kar sakta hoon",
+      "variants": {
+        "baseline_clean": {
+          "signal": {
+            "duration_s": 3.92,
+            "rms": 0.16162,
+            "silence_ratio": 0.3571,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1188.0
+          },
+          "asr_hypothesis": "namaste i am your kya saheta",
+          "asr_hypothesis_raw": "Namaste, I am your kya Saheta.",
+          "wer_raw": 0.875,
+          "wer_capped": 0.875,
+          "lsd_to_baseline_clean_db": 0.0,
+          "lsd_channel_damage_db": 0.0
+        },
+        "baseline_distorted": {
+          "signal": {
+            "duration_s": 3.92,
+            "rms": 0.21513,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1606.7
+          },
+          "asr_hypothesis": "namaste i am your jazz co haita kar kaktam",
+          "asr_hypothesis_raw": "Namaste, I am your jazz co-haita kar kaktam.",
+          "wer_raw": 1.0,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 23.902,
+          "lsd_channel_damage_db": 23.902
+        },
+        "adapted_clean": {
+          "signal": {
+            "duration_s": 3.792,
+            "rms": 0.11659,
+            "silence_ratio": 0.3598,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1836.9
+          },
+          "asr_hypothesis": "namaste i am a kid yasa heta kar sattahu",
+          "asr_hypothesis_raw": "Namaste, I am a kid yasa heta kar sattahu.",
+          "wer_raw": 1.0,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 6.875,
+          "lsd_channel_damage_db": 0.0
+        },
+        "adapted_distorted": {
+          "signal": {
+            "duration_s": 3.792,
+            "rms": 0.16721,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1807.5
+          },
+          "asr_hypothesis": "namaste i am 30 years ahead of us at this time",
+          "asr_hypothesis_raw": "Namaste, I am 30 years ahead of us at this time.",
+          "wer_raw": 1.25,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 23.499,
+          "lsd_channel_damage_db": 17.934
+        }
+      }
+    },
+    "p4_hinglish_otp": {
+      "text": "Please verify your OTP, यह केवल 5 minute के लिए valid है।",
+      "reference": "please verify your otp yeh keval 5 minute ke liye valid hai",
+      "variants": {
+        "baseline_clean": {
+          "signal": {
+            "duration_s": 6.672,
+            "rms": 0.10082,
+            "silence_ratio": 0.5526,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 906.5
+          },
+          "asr_hypothesis": "please verify your art",
+          "asr_hypothesis_raw": "Please verify your art.",
+          "wer_raw": 0.75,
+          "wer_capped": 0.75,
+          "lsd_to_baseline_clean_db": 0.0,
+          "lsd_channel_damage_db": 0.0
+        },
+        "baseline_distorted": {
+          "signal": {
+            "duration_s": 6.672,
+            "rms": 0.14248,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1771.0
+          },
+          "asr_hypothesis": "please verify your art yes it i mean delete no it",
+          "asr_hypothesis_raw": "Please verify your art. Yes, it. I mean, delete. No, it.",
+          "wer_raw": 0.75,
+          "wer_capped": 0.75,
+          "lsd_to_baseline_clean_db": 24.313,
+          "lsd_channel_damage_db": 24.313
+        },
+        "adapted_clean": {
+          "signal": {
+            "duration_s": 6.48,
+            "rms": 0.07596,
+            "silence_ratio": 0.2531,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1531.1
+          },
+          "asr_hypothesis": "please verify your luck you get me it can you know it",
+          "asr_hypothesis_raw": "Please verify your luck. You get me it. Can you know it?",
+          "wer_raw": 0.75,
+          "wer_capped": 0.75,
+          "lsd_to_baseline_clean_db": 10.052,
+          "lsd_channel_damage_db": 0.0
+        },
+        "adapted_distorted": {
+          "signal": {
+            "duration_s": 6.48,
+            "rms": 0.12951,
+            "silence_ratio": 0.0,
+            "clipping_ratio": 0.0,
+            "spectral_centroid_hz": 1905.8
+          },
+          "asr_hypothesis": "we ain t there why you re hot you get it i mean it i mean it come with it",
+          "asr_hypothesis_raw": "We ain't there why you're hot. You get it. I mean it. I mean it. Come with it.",
+          "wer_raw": 1.6666666666666667,
+          "wer_capped": 1.0,
+          "lsd_to_baseline_clean_db": 25.727,
+          "lsd_channel_damage_db": 16.732
+        }
+      }
+    }
+  },
+  "config_snapshot": {
+    "sample_rate": 16000,
+    "tts": {
+      "model_en": "facebook/mms-tts-eng",
+      "model_hi": "facebook/mms-tts-hin",
+      "segment_silence_ms": 80
+    },
+    "distortion": {
+      "enable_resample_8k": true,
+      "enable_mu_law": true,
+      "enable_bandpass": true,
+      "bandpass_low": 300,
+      "bandpass_high": 3400,
+      "enable_pink_noise": true,
+      "noise_snr_db": 8,
+      "enable_soft_clip": true,
+      "clip_threshold": 0.7,
+      "enable_reverb": false,
+      "reverb_decay": 0.25
+    },
+    "adaptation": {
+      "segment_seconds": 2.0,
+      "batch_size": 4,
+      "num_steps": 400,
+      "lr": 0.0003,
+      "channels": 32,
+      "num_blocks": 3,
+      "residual_scale": 0.35,
+      "seed": 0,
+      "device": "auto"
+    },
+    "dataset": {
+      "name": "google/fleurs",
+      "config": "hi_in",
+      "split": "train",
+      "num_samples": 20
+    }
+  }
+}
